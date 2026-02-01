@@ -1,0 +1,10 @@
+Flask
+numpy==1.26.4
+tensorflow==2.16.1
+keras==3.8.0
+h5py==3.10.0
+Pillow
+opencv-python
+requests
+Flask-Cors
+waitress
